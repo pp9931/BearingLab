@@ -1,5 +1,5 @@
 * text=auto
-*.cmd text eol=crlf
+*.cmd -text
 *.csv -text
 *.npz binary
 *.npy binary
