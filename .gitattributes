@@ -1,0 +1,7 @@
+* text=auto
+*.cmd text eol=crlf
+*.csv -text
+*.npz binary
+*.npy binary
+*.onnx binary
+*.png binary

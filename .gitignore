@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+var/
+reports/
+verify-*/
+build/
+dist/
+*.log
+*.sqlite*
+assets/archive.npy
+assets/archive.pending
+tools/*.pt
