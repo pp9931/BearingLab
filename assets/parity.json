@@ -1,0 +1,105 @@
+{
+  "version": "a0b4217d6ffd",
+  "results": [
+    {
+      "file": "ball_20_0.csv",
+      "checked": 127,
+      "max_score_error": 0.0014129025340315626
+    },
+    {
+      "file": "ball_30_2.csv",
+      "checked": 127,
+      "max_score_error": 0.0007529787921423114
+    },
+    {
+      "file": "health_20_0.csv",
+      "checked": 127,
+      "max_score_error": 0.0017626715681844929
+    },
+    {
+      "file": "health_30_2.csv",
+      "checked": 127,
+      "max_score_error": 0.0006773728678421409
+    },
+    {
+      "file": "inner_20_0.csv",
+      "checked": 127,
+      "max_score_error": 0.001728797793221104
+    },
+    {
+      "file": "inner_30_2.csv",
+      "checked": 127,
+      "max_score_error": 0.0011302726822375875
+    },
+    {
+      "file": "outer_20_0.csv",
+      "checked": 127,
+      "max_score_error": 0.00045655786920437147
+    },
+    {
+      "file": "outer_30_2.csv",
+      "checked": 127,
+      "max_score_error": 0.0013952110762805725
+    },
+    {
+      "file": "ib1000_2.csv",
+      "checked": 61,
+      "max_score_error": 0.00027271335922873785
+    },
+    {
+      "file": "ib600_2.csv",
+      "checked": 61,
+      "max_score_error": 0.00021558027975543403
+    },
+    {
+      "file": "ib800_2.csv",
+      "checked": 61,
+      "max_score_error": 0.0003923975144737024
+    },
+    {
+      "file": "n1000_3_2.csv",
+      "checked": 183,
+      "max_score_error": 0.0026060706737183192
+    },
+    {
+      "file": "n600_3_2.csv",
+      "checked": 183,
+      "max_score_error": 0.0003272033464124524
+    },
+    {
+      "file": "n800_3_2.csv",
+      "checked": 183,
+      "max_score_error": 0.0004137189136492747
+    },
+    {
+      "file": "ob1000_2.csv",
+      "checked": 61,
+      "max_score_error": 0.0005863706856543693
+    },
+    {
+      "file": "ob600_2.csv",
+      "checked": 61,
+      "max_score_error": 9.271883740935571e-05
+    },
+    {
+      "file": "ob800_2.csv",
+      "checked": 61,
+      "max_score_error": 0.0003202452697670388
+    },
+    {
+      "file": "tb1000_2.csv",
+      "checked": 61,
+      "max_score_error": 0.0006521831933385125
+    },
+    {
+      "file": "tb600_2.csv",
+      "checked": 61,
+      "max_score_error": 0.0024340778032632127
+    },
+    {
+      "file": "tb800_2.csv",
+      "checked": 61,
+      "max_score_error": 0.00023917003023010697
+    }
+  ]
+}

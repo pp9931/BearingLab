@@ -1,0 +1,58 @@
+{
+  "dataset": "f338e23c219792765a64471f158dad9f3a7b34f0dd7b08e90d85197d7a0c1d70",
+  "encoder_sha": "5533548d80e3d0932e4ffe77768a26d7d030c60ed1ff80bfa4cf74e1d54f5251",
+  "folds": [
+    {
+      "name": "SEU 20-0",
+      "source": [
+        "SEU 30-2"
+      ],
+      "train": 508,
+      "test": 508,
+      "sha": "bdde988d1b67771e39c8deba58a7ba49514b8216cf0c40fea6338433e1c16db0"
+    },
+    {
+      "name": "SEU 30-2",
+      "source": [
+        "SEU 20-0"
+      ],
+      "train": 508,
+      "test": 508,
+      "sha": "bf3df4fd8f801fc5f7aea2505feff3708ee65a0b15830cd1d8ae9cb8ad4b9365"
+    },
+    {
+      "name": "JNU 600",
+      "source": [
+        "JNU 800",
+        "JNU 1000"
+      ],
+      "train": 732,
+      "test": 366,
+      "sha": "1730d1d67334c2c205fbf7848bf36453f01190a716ba020233afe64bd1c54eb0"
+    },
+    {
+      "name": "JNU 800",
+      "source": [
+        "JNU 600",
+        "JNU 1000"
+      ],
+      "train": 732,
+      "test": 366,
+      "sha": "130022d90e2148e4ad4763c36e6f8ab6698de926311ea7544fae932bfc2f3c66"
+    },
+    {
+      "name": "JNU 1000",
+      "source": [
+        "JNU 600",
+        "JNU 800"
+      ],
+      "train": 732,
+      "test": 366,
+      "sha": "2ef326cc88787510e152ef07ce500c9a41e3caaec02bf375f9e92955f70f0e48"
+    }
+  ],
+  "window": 8192,
+  "alpha": 1,
+  "ridge": 0.01,
+  "version": "a0b4217d6ffd"
+}

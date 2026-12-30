@@ -1,0 +1,9 @@
+file,old_header,channels_2_to_4_equal
+ball_20_0.csv,"Title:,outer_20_0_1-10,,,,,,,",True
+ball_30_2.csv,Title:	outer_30_2_1-10,True
+health_20_0.csv,Title:	health_20_0_1_10,True
+health_30_2.csv,Title:	health_30_2_1-10,True
+inner_20_0.csv,Title:	inner_20_0_1-10,True
+inner_30_2.csv,Title:	inner_20_0_1-10,True
+outer_20_0.csv,Title:	outer_20_0_1-10,True
+outer_30_2.csv,Title:	outer_20_0_1-10,True
